@@ -1,0 +1,3 @@
+HELLO2026-05-23T06:09:38+00:00 - process_signup called
+POST: {"name":"natnael abebe","phone":"0966080363","email":"natnaelabebe848@gmail.com","password":"123456","password2":"123456"}
+2026-05-23T06:09:41+00:00 - signup success for: natnaelabebe848@gmail.com
